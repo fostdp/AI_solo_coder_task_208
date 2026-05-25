@@ -1,0 +1,182 @@
+[
+  {
+    "id": "butterfly-001",
+    "name": "菜粉蝶",
+    "scientificName": "Pieris rapae",
+    "category": "鳞翅目",
+    "color": "白色",
+    "pattern": "斑点",
+    "description": "菜粉蝶是最常见的蝴蝶之一，翅膀白色，带有黑色斑点。成虫喜欢在花丛中飞舞，是重要的传粉昆虫。",
+    "habitat": "菜园、农田、花园",
+    "diet": "花蜜、植物汁液",
+    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=white%20butterfly%20on%20flower%20close%20up&image_size=square",
+    "distribution": {
+      "regions": ["北京", "天津", "河北", "山东", "河南", "江苏", "安徽", "上海", "浙江", "湖北", "湖南", "江西", "福建", "广东", "广西", "海南", "四川", "贵州", "云南", "陕西", "甘肃", "青海", "宁夏", "新疆"],
+      "density": "high",
+      "season": "春季到秋季",
+      "description": "菜粉蝶在中国分布极为广泛，几乎遍及全国各地，是农田和菜园中最常见的蝴蝶种类。"
+    }
+  },
+  {
+    "id": "butterfly-002",
+    "name": "玉带凤蝶",
+    "scientificName": "Papilio polytes",
+    "category": "鳞翅目",
+    "color": "黑色",
+    "pattern": "条纹",
+    "description": "玉带凤蝶是一种美丽的大型蝴蝶，翅膀黑色，后翅有白色带纹。雄蝶和雌蝶外观不同，雌蝶模仿有毒的斑蝶以躲避捕食者。",
+    "habitat": "森林边缘、花园、公园",
+    "diet": "花蜜",
+    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=black%20butterfly%20with%20white%20bands%20on%20green%20leaf&image_size=square",
+    "distribution": {
+      "regions": ["江苏", "浙江", "福建", "广东", "广西", "海南", "四川", "贵州", "云南", "重庆", "湖北", "湖南", "江西", "安徽", "台湾"],
+      "density": "medium",
+      "season": "夏季到秋季",
+      "description": "玉带凤蝶主要分布在中国南方地区，喜欢温暖湿润的气候，在城市公园和花园中也常能见到。"
+    }
+  },
+  {
+    "id": "beetle-001",
+    "name": "七星瓢虫",
+    "scientificName": "Coccinella septempunctata",
+    "category": "鞘翅目",
+    "color": "红色",
+    "pattern": "斑点",
+    "description": "七星瓢虫是著名的益虫，成虫和幼虫都以蚜虫为食，是农业上重要的天敌昆虫。",
+    "habitat": "农田、菜园、草地",
+    "diet": "蚜虫、介壳虫",
+    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=red%20ladybug%20with%20seven%20black%20spots%20on%20green%20leaf&image_size=square",
+    "distribution": {
+      "regions": ["北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江", "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "四川", "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆"],
+      "density": "high",
+      "season": "春季到秋季",
+      "description": "七星瓢虫是中国分布最广的瓢虫种类之一，从东北到西南都有分布，是农业害虫的重要天敌。"
+    }
+  },
+  {
+    "id": "beetle-002",
+    "name": "独角仙",
+    "scientificName": "Allomyrina dichotoma",
+    "category": "鞘翅目",
+    "color": "棕色",
+    "pattern": "光滑",
+    "description": "独角仙是一种大型甲虫，雄虫头部有独特的角状突起。它们是森林生态系统的重要分解者。",
+    "habitat": "阔叶林、果园",
+    "diet": "树液、腐烂水果",
+    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=large%20brown%20rhinoceros%20beetle%20on%20tree%20bark&image_size=square",
+    "distribution": {
+      "regions": ["河北", "山西", "辽宁", "吉林", "黑龙江", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "海南", "四川", "贵州", "云南", "陕西", "甘肃", "台湾"],
+      "density": "medium",
+      "season": "夏季",
+      "description": "独角仙在中国东部和南部地区广泛分布，喜欢栖息在阔叶林中，夏季是成虫活动的高峰期。"
+    }
+  },
+  {
+    "id": "dragonfly-001",
+    "name": "碧伟蜓",
+    "scientificName": "Anax parthenope",
+    "category": "蜻蜓目",
+    "color": "绿色",
+    "pattern": "条纹",
+    "description": "碧伟蜓是一种大型蜻蜓，身体呈绿色，飞行能力极强。它们是出色的空中捕食者，能捕捉蚊子、苍蝇等小型昆虫。",
+    "habitat": "池塘、湖泊、溪流",
+    "diet": "小型昆虫",
+    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=green%20dragonfly%20hovering%20over%20water&image_size=square",
+    "distribution": {
+      "regions": ["北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江", "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "四川", "贵州", "云南", "陕西", "甘肃", "青海", "宁夏", "新疆"],
+      "density": "medium",
+      "season": "夏季到初秋",
+      "description": "碧伟蜓在中国各地都有分布，只要有水的地方就可能见到它们的身影，是水域生态系统的重要组成部分。"
+    }
+  },
+  {
+    "id": "bee-001",
+    "name": "中华蜜蜂",
+    "scientificName": "Apis cerana",
+    "category": "膜翅目",
+    "color": "黄色",
+    "pattern": "条纹",
+    "description": "中华蜜蜂是中国特有的蜜蜂品种，适应力强，是重要的传粉昆虫。它们生产的蜂蜜品质优良。",
+    "habitat": "森林、农田、山区",
+    "diet": "花蜜、花粉",
+    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=honeybee%20on%20yellow%20flower%20collecting%20pollen&image_size=square",
+    "distribution": {
+      "regions": ["北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江", "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "海南", "四川", "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆", "台湾"],
+      "density": "high",
+      "season": "全年",
+      "description": "中华蜜蜂是中国本土蜜蜂，分布遍及全国各地，尤其在山区和森林地区数量较多，对中国农业生产贡献巨大。"
+    }
+  },
+  {
+    "id": "bee-002",
+    "name": "大虎头蜂",
+    "scientificName": "Vespa mandarinia",
+    "category": "膜翅目",
+    "color": "黄色",
+    "pattern": "条纹",
+    "description": "大虎头蜂是世界上最大的胡蜂，体型巨大，毒性较强。它们是捕食性昆虫，以其他昆虫为食。",
+    "habitat": "森林、山区",
+    "diet": "其他昆虫、树液",
+    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=large%20yellow%20hornet%20on%20branch&image_size=square",
+    "distribution": {
+      "regions": ["辽宁", "吉林", "黑龙江", "江苏", "浙江", "安徽", "福建", "江西", "湖北", "湖南", "广东", "广西", "四川", "贵州", "云南", "陕西", "甘肃", "台湾"],
+      "density": "low",
+      "season": "夏季到秋季",
+      "description": "大虎头蜂主要分布在中国南方和东部的山区森林中，在城市中较为少见，遇到时需保持安全距离。"
+    }
+  },
+  {
+    "id": "grasshopper-001",
+    "name": "东亚飞蝗",
+    "scientificName": "Locusta migratoria",
+    "category": "直翅目",
+    "color": "绿色",
+    "pattern": "光滑",
+    "description": "东亚飞蝗是重要的农业害虫，大发生时会形成蝗灾，严重威胁农作物生产。但它们也是许多鸟类和爬行动物的食物来源。",
+    "habitat": "农田、草原、荒地",
+    "diet": "禾本科植物",
+    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=green%20grasshopper%20on%20grass%20blade&image_size=square",
+    "distribution": {
+      "regions": ["北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江", "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "海南", "四川", "贵州", "云南", "陕西", "甘肃", "青海", "宁夏", "新疆"],
+      "density": "medium",
+      "season": "夏季到秋季",
+      "description": "东亚飞蝗在中国历史上曾造成严重蝗灾，现在通过有效防治已大幅减少，但在北方草原和农田地区仍有分布。"
+    }
+  },
+  {
+    "id": "ant-001",
+    "name": "日本弓背蚁",
+    "scientificName": "Camponotus japonicus",
+    "category": "膜翅目",
+    "color": "黑色",
+    "pattern": "光滑",
+    "description": "日本弓背蚁是一种大型蚂蚁，体型较大，行动敏捷。它们是社会性昆虫，分工明确，生活在复杂的蚁群中。",
+    "habitat": "森林、公园、庭院",
+    "diet": "昆虫、花蜜、植物汁液",
+    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=large%20black%20ant%20on%20ground&image_size=square",
+    "distribution": {
+      "regions": ["北京", "天津", "河北", "山西", "辽宁", "吉林", "黑龙江", "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "四川", "贵州", "云南", "陕西", "甘肃"],
+      "density": "medium",
+      "season": "春季到秋季",
+      "description": "日本弓背蚁在中国东部地区广泛分布，喜欢在树木和土壤中筑巢，是城市和森林中常见的大型蚂蚁。"
+    }
+  },
+  {
+    "id": "moth-001",
+    "name": "绿尾大蚕蛾",
+    "scientificName": "Actias selene",
+    "category": "鳞翅目",
+    "color": "绿色",
+    "pattern": "斑点",
+    "description": "绿尾大蚕蛾是一种美丽的大型蛾类，翅膀呈淡绿色，后翅有细长的尾突。成虫不进食，寿命很短。",
+    "habitat": "阔叶林、果园",
+    "diet": "成虫不进食",
+    "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=large%20green%20silk%20moth%20with%20long%20tails%20on%20leaf&image_size=square",
+    "distribution": {
+      "regions": ["河北", "山西", "辽宁", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "四川", "贵州", "云南", "陕西", "甘肃"],
+      "density": "low",
+      "season": "春季到夏季",
+      "description": "绿尾大蚕蛾在中国东部和南部地区有分布，成虫常在夜间活动，具有较强的趋光性。"
+    }
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "88b7d18f-be50-46b7-ad1d-96930e00653d",
+    "insectId": "butterfly-001",
+    "timestamp": "2026-05-10T04:14:58.518Z",
+    "insect": {
+      "id": "butterfly-001",
+      "name": "菜粉蝶",
+      "scientificName": "Pieris rapae",
+      "category": "鳞翅目",
+      "color": "白色",
+      "pattern": "斑点",
+      "description": "菜粉蝶是最常见的蝴蝶之一，翅膀白色，带有黑色斑点。成虫喜欢在花丛中飞舞，是重要的传粉昆虫。",
+      "habitat": "菜园、农田、花园",
+      "diet": "花蜜、植物汁液",
+      "imageUrl": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=white%20butterfly%20on%20flower%20close%20up&image_size=square"
+    }
+  }
+]

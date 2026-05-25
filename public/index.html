@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>昆虫识别图鉴</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🐛 昆虫识别图鉴</h1>
+      <p class="subtitle">上传照片，识别昆虫种类，探索昆虫世界</p>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="identify">🔍 识别</button>
+      <button class="tab-btn" data-tab="guide">📚 图鉴</button>
+      <button class="tab-btn" data-tab="map">🗺️ 分布地图</button>
+      <button class="tab-btn" data-tab="logs">📋 日志</button>
+      <button class="tab-btn" data-tab="favorites">⭐ 收藏</button>
+    </nav>
+
+    <main>
+      <section id="identify" class="tab-content active">
+        <div class="identify-section">
+          <div class="upload-area" id="uploadArea">
+            <input type="file" id="fileInput" accept="image/*" hidden>
+            <div class="upload-icon">📷</div>
+            <p class="upload-text">点击或拖拽上传昆虫照片</p>
+            <p class="upload-hint">支持 JPG、PNG 格式</p>
+          </div>
+          
+          <div id="previewArea" class="preview-area hidden">
+            <img id="previewImage" alt="预览图片">
+            <button id="reuploadBtn" class="btn btn-secondary">重新上传</button>
+            <button id="identifyBtn" class="btn btn-primary">开始识别</button>
+          </div>
+
+          <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>正在分析图片特征...</p>
+          </div>
+
+          <div id="results" class="results hidden">
+            <h2>识别结果</h2>
+            <div id="analysisInfo" class="analysis-info"></div>
+            <div id="resultList" class="result-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="guide" class="tab-content">
+        <div class="guide-section">
+          <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="搜索昆虫名称...">
+            <select id="categoryFilter">
+              <option value="">所有类别</option>
+              <option value="鳞翅目">鳞翅目</option>
+              <option value="鞘翅目">鞘翅目</option>
+              <option value="蜻蜓目">蜻蜓目</option>
+              <option value="膜翅目">膜翅目</option>
+              <option value="直翅目">直翅目</option>
+            </select>
+          </div>
+          <div id="insectList" class="insect-grid"></div>
+        </div>
+      </section>
+
+      <section id="map" class="tab-content">
+        <div class="map-section">
+          <div class="map-header">
+            <h2>🗺️ 中国昆虫分布地图</h2>
+            <div class="map-controls">
+              <select id="regionFilter">
+                <option value="">全部地区</option>
+                <option value="华北">华北地区</option>
+                <option value="东北">东北地区</option>
+                <option value="华东">华东地区</option>
+                <option value="华中">华中地区</option>
+                <option value="华南">华南地区</option>
+                <option value="西南">西南地区</option>
+                <option value="西北">西北地区</option>
+              </select>
+              <select id="densityFilter">
+                <option value="">全部密度</option>
+                <option value="high">高密度</option>
+                <option value="medium">中等密度</option>
+                <option value="low">低密度</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="map-container">
+            <div class="china-map" id="chinaMap">
+              <svg viewBox="0 0 800 600" class="map-svg">
+                <defs>
+                  <linearGradient id="mapBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#e8f5e9;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#c8e6c9;stop-opacity:1" />
+                  </linearGradient>
+                </defs>
+                <rect width="800" height="600" fill="url(#mapBg)" rx="10"/>
+              </svg>
+              <div id="mapRegions" class="map-regions"></div>
+            </div>
+            
+            <div class="map-legend">
+              <h3>图例说明</h3>
+              <div class="legend-item">
+                <div class="legend-color high"></div>
+                <span>高密度分布</span>
+              </div>
+              <div class="legend-item">
+                <div class="legend-color medium"></div>
+                <span>中等密度分布</span>
+              </div>
+              <div class="legend-item">
+                <div class="legend-color low"></div>
+                <span>低密度分布</span>
+              </div>
+              <div class="legend-item">
+                <div class="legend-color none"></div>
+                <span>暂无记录</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="map-insects">
+            <h3>📍 该地区常见昆虫</h3>
+            <div id="regionInsects" class="insect-grid"></div>
+            <p id="emptyRegionInsects" class="empty-state hidden">请选择地区查看当地常见昆虫</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="logs" class="tab-content">
+        <div class="logs-section">
+          <h2>识别日志</h2>
+          <div id="logsList" class="logs-list"></div>
+          <p id="emptyLogs" class="empty-state hidden">暂无识别记录</p>
+        </div>
+      </section>
+
+      <section id="favorites" class="tab-content">
+        <div class="favorites-section">
+          <h2>我的收藏</h2>
+          <div id="favoritesList" class="insect-grid"></div>
+          <p id="emptyFavorites" class="empty-state hidden">暂无收藏，快去图鉴中收藏感兴趣的昆虫吧！</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
